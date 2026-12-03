@@ -102,6 +102,41 @@ push-apple.com.akadns.net
 courier-push-apple.com.akadns.net
 configuration-lb.ls-apple.com.akadns.net
 
+# ── LB / Akamai edge (balancer hosts, safe for direct) ─────────────────────
+apple-support.akadns.net
+apple.com.akadns.net
+apple.com.edgekey.net
+cdn-apple.com.akadns.net
+icloud.com.akadns.net
+icloud.com.edgekey.net
+itunes-apple.com.akadns.net
+ls-apple.com.akadns.net
+origin-apple.com.akadns.net
+
+# ── Music / Podcasts / TV / News services ──────────────────────────────────
+music.apple.com
+musickit.net
+applemusic.com
+applemusicconnect.com
+applepodcasts.com
+podcasts.apple.com
+tv.apple.com
+apple.news
+
+# ── Developer / events / notarization CDN ──────────────────────────────────
+apple-cloudkit.com
+carekit.org
+researchandcare.org
+p-events-delivery.akamaized.net
+appleworldwidedeveloper.hb-api.omtrdc.net
+appleworldwidedeveloper.sc.omtrdc.net
+notary-submissions-prod.s3-accelerate.amazonaws.com
+notary-submissions-prod.s3.us-west-2.amazonaws.com
+
+# ── Swift open-source infra ────────────────────────────────────────────────
+swift.org
+appleswift.com
+
 # ── Core CDN (already in base) ──────────────────────────────────────────────
 mzstatic.com
 itunes.apple.com
